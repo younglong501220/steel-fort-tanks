@@ -112,38 +112,25 @@ export class GameRenderer {
     ctx.fillStyle = '#111111';
     ctx.fillRect(x, y, TILE_SIZE, TILE_SIZE);
 
-    // Gold Eagle crest
-    ctx.fillStyle = '#facc15'; // bright gold
-
-    // Wings
-    ctx.fillRect(x + 4, y + 10, 24, 12);
-    ctx.fillRect(x + 2, y + 8, 28, 4);
-    ctx.fillRect(x + 6, y + 6, 20, 3);
-
-    // Eagle Head & Beak
-    ctx.fillStyle = '#ffffff';
-    ctx.fillRect(x + 12, y + 3, 8, 7);
-    ctx.fillStyle = '#eab308';
-    ctx.fillRect(x + 15, y + 6, 5, 3); // Beak
-    ctx.fillStyle = '#000000';
-    ctx.fillRect(x + 14, y + 5, 2, 2); // Eye
-
-    // Shield body
-    ctx.fillStyle = '#ef4444'; // Red shield
-    ctx.fillRect(x + 11, y + 13, 10, 10);
-    ctx.fillStyle = '#ffffff';
-    ctx.fillRect(x + 13, y + 15, 6, 6);
-    ctx.fillStyle = '#f59e0b';
-    ctx.fillRect(x + 14, y + 16, 4, 4);
-
-    // Base pedestal
-    ctx.fillStyle = '#854d0e';
-    ctx.fillRect(x + 8, y + 24, 16, 6);
+    // Command beacon: golden star on a blue bunker
+    ctx.fillStyle = '#1e3a8a';
+    ctx.fillRect(x + 3, y + 12, 26, 16);
+    ctx.fillStyle = '#3b82f6';
+    ctx.fillRect(x + 5, y + 14, 22, 12);
+    ctx.fillStyle = '#facc15';
+    // star (pixel style)
+    ctx.fillRect(x + 14, y + 3, 4, 20);
+    ctx.fillRect(x + 8, y + 9, 16, 4);
+    ctx.fillRect(x + 10, y + 7, 12, 8);
+    ctx.fillRect(x + 11, y + 15, 3, 6);
+    ctx.fillRect(x + 18, y + 15, 3, 6);
+    ctx.fillStyle = '#fff7c2';
+    ctx.fillRect(x + 15, y + 9, 2, 6);
   }
 
   private drawBaseDead(x: number, y: number) {
     const ctx = this.ctx;
-    // Destroyed base ruin
+    // Destroyed beacon ruin
     ctx.fillStyle = '#262626';
     ctx.fillRect(x, y, TILE_SIZE, TILE_SIZE);
 

@@ -154,13 +154,13 @@ export default function App() {
       <header className="w-full max-w-2xl flex items-center justify-between pb-2 mb-2 border-b border-[#2d2d2d]">
         <div className="flex items-center gap-2">
           <div className="w-6 h-6 rounded bg-[#e52521] flex items-center justify-center font-pixel text-[10px] text-white shadow">
-            FC
+            SF
           </div>
           <h1
             id="main-title"
             className="font-pixel text-lg md:text-xl text-[#e52521] tracking-wider drop-shadow-[2px_2px_0px_#fccc00]"
           >
-            BATTLE CITY 1985
+            STEEL FORT
           </h1>
         </div>
 
@@ -219,13 +219,13 @@ export default function App() {
           id="arcade-console"
           className="relative bg-[#6b7280] p-3 md:p-4 rounded-xl border-4 border-[#374151] shadow-[0_20px_50px_rgba(0,0,0,0.9)] max-w-full"
         >
-          {/* Famicom Decorative Header Badge */}
+          {/* Decorative header badge */}
           <div className="flex items-center justify-between text-[9px] font-pixel text-[#1f2937] px-1 pb-2">
             <span className="flex items-center gap-1 font-bold">
               <Swords className="w-3 h-3 text-[#b91c1c]" /> 8-BIT TANK BATTLEFIELD
             </span>
             <span className="flex items-center gap-1 font-bold">
-              <Shield className="w-3 h-3 text-[#15803d]" /> DEFEND THE EAGLE
+              <Shield className="w-3 h-3 text-[#15803d]" /> DEFEND THE BEACON
             </span>
           </div>
 
@@ -312,7 +312,7 @@ export default function App() {
             <div className="font-pixel text-[#facc15] text-[11px] mb-1">【戰術情報與圖塊說明】</div>
             <p>• <span className="text-[#ea580c] font-bold">紅磚牆（Brick）</span>：可被任何子彈摧毀開闢路徑。</p>
             <p>• <span className="text-[#e2e8f0] font-bold">鋼鐵牆（Steel）</span>：常規砲彈無法擊穿，彈道會被吸收。</p>
-            <p>• <span className="text-[#facc15] font-bold">老鷹基地（Base）</span>：守衛目標！若基地被敵方或我方子彈擊毀，遊戲直接失敗。</p>
+            <p>• <span className="text-[#facc15] font-bold">星標指揮塔（Base）</span>：守衛目標！若基地被敵方或我方子彈擊毀，遊戲直接失敗。</p>
             <p>• <span className="text-[#38bdf8] font-bold">敵方裝甲坦克</span>：綠色或多色重裝甲坦克需要連續命中 3 發才能消滅。</p>
             <p>• <span className="text-[#4ade80] font-bold">重生護盾</span>：剛出生或復活時享有 2 秒無敵光環護盾。</p>
           </div>

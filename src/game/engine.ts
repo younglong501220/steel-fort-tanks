@@ -75,7 +75,7 @@ export class GameEngine {
 
   private getStoredHighScore(): number {
     try {
-      const saved = localStorage.getItem('battle_city_highscore');
+      const saved = (localStorage.getItem('steel_fort_highscore') ?? localStorage.getItem('battle_city_highscore'));
       return saved ? parseInt(saved, 10) || 0 : 0;
     } catch {
       return 0;
@@ -86,7 +86,7 @@ export class GameEngine {
     if (this.score > this.highScore) {
       this.highScore = this.score;
       try {
-        localStorage.setItem('battle_city_highscore', this.highScore.toString());
+        localStorage.setItem('steel_fort_highscore', this.highScore.toString());
       } catch {
         // Storage safety
       }
@@ -464,7 +464,7 @@ export class GameEngine {
         // Strategic direction choice
         const rand = Math.random();
         if (rand < 0.45) {
-          // Bias towards eagle base (DOWN)
+          // Bias towards beacon base (DOWN)
           enemy.dir = Direction.DOWN;
         } else if (rand < 0.65) {
           // Towards player horizontal
