@@ -151,7 +151,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#141414] text-white flex flex-col items-center justify-between p-3 md:p-6 select-none font-sans">
       {/* Top Header Bar */}
-      <header className="w-full max-w-2xl flex items-center justify-between pb-2 mb-2 border-b border-[#2d2d2d]">
+      <header data-fit="keep" className="w-full max-w-2xl flex items-center justify-between pb-2 mb-2 border-b border-[#2d2d2d]">
         <div className="flex items-center gap-2">
           <div className="w-6 h-6 rounded bg-[#e52521] flex items-center justify-center font-pixel text-[10px] text-white shadow">
             SF
@@ -214,7 +214,8 @@ export default function App() {
       </header>
 
       {/* Main Arcade Frame */}
-      <main className="flex flex-col items-center justify-center w-full my-auto">
+      {/* 手機上：戰場＋觸控按鈕一起縮放到一屏內 */}
+      <main data-fit="block" className="sf-fit flex flex-col items-center justify-center w-full my-auto">
         <div
           id="arcade-console"
           className="relative bg-[#6b7280] p-3 md:p-4 rounded-xl border-4 border-[#374151] shadow-[0_20px_50px_rgba(0,0,0,0.9)] max-w-full"
@@ -270,7 +271,7 @@ export default function App() {
         </div>
 
         {/* Virtual Gamepad for Mobile & Touch */}
-        <div className="w-full max-w-md">
+        <div className="sf-controls w-full max-w-md">
           <VirtualControls
             engine={engineRef.current}
             onFire={handleFire}

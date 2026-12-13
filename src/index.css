@@ -28,3 +28,9 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #666;
 }
+
+/* 手機橫放：觸控按鈕移到戰場右邊，整塊再縮放到一屏 */
+@media (orientation: landscape) and (pointer: coarse) and (max-height: 600px) {
+  .sf-fit { flex-direction: row !important; align-items: center !important; justify-content: center !important; gap: 16px; }
+  .sf-fit > .sf-controls { width: auto !important; max-width: 340px; }
+}
